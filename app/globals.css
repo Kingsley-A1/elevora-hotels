@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 57% 95%;
+    --foreground: 221 39% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 221 39% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 221 39% 11%;
+
+    --primary: 216 59% 8%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 34 46% 90%;
+    --secondary-foreground: 221 39% 11%;
+
+    --muted: 34 46% 90%;
+    --muted-foreground: 220 9% 46%;
+
+    --accent: 39 48% 57%;
+    --accent-foreground: 216 59% 8%;
+
+    --destructive: 0 74% 42%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 32 33% 88%;
+    --input: 32 33% 88%;
+    --ring: 39 48% 57%;
+
+    --radius: 1rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .hero-gradient {
+    background: linear-gradient(135deg, #FAF4EA 0%, #FFFFFF 50%, #F1E6D8 100%);
+  }
+
+  .navy-gradient {
+    background: linear-gradient(135deg, #08111F 0%, #102033 100%);
+  }
+
+  .gold-glow {
+    background: radial-gradient(circle, rgba(201, 164, 92, 0.2) 0%, rgba(201, 164, 92, 0) 62%);
+  }
+}

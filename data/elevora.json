@@ -1,0 +1,187 @@
+{
+  "hotel": {
+    "name": "Elevora Hotels",
+    "tagline": "Elevated hospitality, quietly exceptional.",
+    "location": "Ikoyi, Lagos",
+    "description": "A refined hotel reservation experience designed for guests who value calm luxury, clear booking, and thoughtful arrival-to-checkout service.",
+    "phone": "+234 808 807 1657",
+    "email": "concierge@elevora.demo",
+    "heroImage": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1800&q=80"
+  },
+  "stats": [
+    { "label": "Rooms & suites", "value": "64", "detail": "Curated for refined stays" },
+    { "label": "Avg. booking time", "value": "3 min", "detail": "Clear reservation flow" },
+    { "label": "Guest rating", "value": "4.9", "detail": "From recent stays" },
+    { "label": "Concierge", "value": "24/7", "detail": "Arrival to checkout" }
+  ],
+  "rooms": [
+    {
+      "id": "room-001",
+      "slug": "atelier-king-room",
+      "name": "Atelier King Room",
+      "shortDescription": "A polished king room for calm business and leisure stays.",
+      "description": "The Atelier King Room pairs warm textures, composed lighting, a generous work zone, and a refined sleeping area for guests who want a premium stay without unnecessary noise.",
+      "pricePerNight": 145000,
+      "currency": "NGN",
+      "capacity": 2,
+      "beds": "1 king bed",
+      "size": "38 sqm",
+      "availability": "available",
+      "roomsLeft": 8,
+      "images": [
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1400&q=80",
+        "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "amenities": ["Fast Wi-Fi", "Executive workspace", "Smart TV", "Rain shower", "Evening turndown", "Room service"],
+      "policies": ["Check-in from 2:00 PM", "Check-out by 11:00 AM", "Free cancellation within 24 hours"],
+      "featured": true,
+      "rating": 4.8
+    },
+    {
+      "id": "room-002",
+      "slug": "terrace-deluxe-suite",
+      "name": "Terrace Deluxe Suite",
+      "shortDescription": "A calm suite with a private terrace and refined lounge space.",
+      "description": "The Terrace Deluxe Suite gives guests more breathing room, a private terrace, premium bedding, and a quiet lounge area designed for restful evenings and elevated mornings.",
+      "pricePerNight": 245000,
+      "currency": "NGN",
+      "capacity": 3,
+      "beds": "1 king bed + lounge sofa",
+      "size": "58 sqm",
+      "availability": "few_left",
+      "roomsLeft": 2,
+      "images": [
+        "https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1400&q=80",
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "amenities": ["Private terrace", "Complimentary breakfast", "Fast Wi-Fi", "Mini lounge", "Premium toiletries", "Concierge support"],
+      "policies": ["Check-in from 2:00 PM", "Check-out by 12:00 PM", "No smoking inside suite"],
+      "featured": true,
+      "rating": 4.9
+    },
+    {
+      "id": "room-003",
+      "slug": "elevora-signature-suite",
+      "name": "Elevora Signature Suite",
+      "shortDescription": "A spacious signature suite for executive stays and special arrivals.",
+      "description": "The Elevora Signature Suite is built for guests who need privacy, space, and quiet service: a separate lounge, refined bath area, priority check-in, and a concierge-ready arrival experience.",
+      "pricePerNight": 385000,
+      "currency": "NGN",
+      "capacity": 4,
+      "beds": "1 king bed + private lounge",
+      "size": "86 sqm",
+      "availability": "available",
+      "roomsLeft": 4,
+      "images": [
+        "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1400&q=80",
+        "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "amenities": ["Private lounge", "Priority check-in", "Breakfast included", "Work desk", "Luxury bath", "Dedicated concierge"],
+      "policies": ["Check-in from 2:00 PM", "Check-out by 12:00 PM", "Deposit required for signature suites"],
+      "featured": true,
+      "rating": 5.0
+    },
+    {
+      "id": "room-004",
+      "slug": "courtyard-family-suite",
+      "name": "Courtyard Family Suite",
+      "shortDescription": "A refined family suite with space, privacy, and practical comfort.",
+      "description": "Designed for family stays that should still feel composed, the Courtyard Family Suite includes flexible sleeping, extra storage, a calm seating area, and easy service access.",
+      "pricePerNight": 285000,
+      "currency": "NGN",
+      "capacity": 5,
+      "beds": "2 queen beds + seating area",
+      "size": "72 sqm",
+      "availability": "available",
+      "roomsLeft": 5,
+      "images": [
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1400&q=80",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1400&q=80"
+      ],
+      "amenities": ["Family layout", "Breakfast option", "Fast Wi-Fi", "Extra storage", "Smart TV", "Laundry support"],
+      "policies": ["Check-in from 2:00 PM", "Check-out by 11:00 AM", "Children welcome"],
+      "featured": false,
+      "rating": 4.7
+    }
+  ],
+  "bookings": [
+    {
+      "id": "booking-001",
+      "reference": "ELV-34091",
+      "guestId": "guest-001",
+      "roomId": "room-002",
+      "checkIn": "2026-07-18",
+      "checkOut": "2026-07-21",
+      "guests": 2,
+      "status": "confirmed",
+      "total": 735000,
+      "currency": "NGN",
+      "createdAt": "2026-06-08"
+    },
+    {
+      "id": "booking-002",
+      "reference": "ELV-34092",
+      "guestId": "guest-002",
+      "roomId": "room-003",
+      "checkIn": "2026-07-22",
+      "checkOut": "2026-07-24",
+      "guests": 3,
+      "status": "pending_payment",
+      "total": 770000,
+      "currency": "NGN",
+      "createdAt": "2026-06-09"
+    },
+    {
+      "id": "booking-003",
+      "reference": "ELV-34088",
+      "guestId": "guest-003",
+      "roomId": "room-001",
+      "checkIn": "2026-06-12",
+      "checkOut": "2026-06-15",
+      "guests": 1,
+      "status": "completed",
+      "total": 435000,
+      "currency": "NGN",
+      "createdAt": "2026-05-28"
+    }
+  ],
+  "guests": [
+    { "id": "guest-001", "name": "Amara Cole", "email": "amara@example.com", "phone": "+234 801 000 1100" },
+    { "id": "guest-002", "name": "David Mensah", "email": "david@example.com", "phone": "+234 802 000 2200" },
+    { "id": "guest-003", "name": "Nora Ekanem", "email": "nora@example.com", "phone": "+234 803 000 3300" }
+  ],
+  "experiences": [
+    {
+      "title": "Signature dining",
+      "description": "A refined dining experience with calm service and carefully prepared menus.",
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Executive lounge",
+      "description": "Quiet work and meeting corners for guests who need focus without leaving the hotel.",
+      "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Terrace evenings",
+      "description": "A composed outdoor setting for evening rest, conversations, and calm city views.",
+      "image": "https://images.unsplash.com/photo-1563911302283-d2bc129e7570?auto=format&fit=crop&w=1200&q=80"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Ifeoma A.",
+      "role": "Business traveler",
+      "quote": "The booking felt clear, the suite matched the description, and check-in was handled with quiet professionalism."
+    },
+    {
+      "name": "Tunde O.",
+      "role": "Weekend guest",
+      "quote": "The interface felt premium without being confusing. I understood the rooms, policies, and payment state quickly."
+    },
+    {
+      "name": "Sarah B.",
+      "role": "Family guest",
+      "quote": "The room choices were easy to compare, and the dashboard made the reservation feel organized from start to finish."
+    }
+  ]
+}
